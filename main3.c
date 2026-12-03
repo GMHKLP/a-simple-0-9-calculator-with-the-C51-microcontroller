@@ -18,7 +18,7 @@ void main()
 			{
 				
 				num2=keyb%10;
-				if(ope=4&&num2==0)
+				if(ope==4&&num2==0)
 				{
 					LCD_ShowString(2,1,"error");
 					Delay(1000);
